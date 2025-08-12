@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Mebleria Home Page" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/js_118_katerynakld/assets/favicon-DRX7alI_.svg" />
+    <title>Mebleria</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script type="module" crossorigin src="/js_118_katerynakld/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/js_118_katerynakld/assets/vendor-Cw2x0rFR.js">
+    <link rel="stylesheet" crossorigin href="/js_118_katerynakld/assets/vendor-BE7bUg82.css">
+    <link rel="stylesheet" crossorigin href="/js_118_katerynakld/assets/index-CzoJ7ahc.css">
+  </head>
+
+  <body>
+    <header class="header">
+  <div class="container">
+    <div class="header-container">
+      <a href="./index.html" class="logo" id="logo">
+        <img src="/js_118_katerynakld/img/svg/logo.svg" alt="Company logo" />
+      </a>
+
+      <nav class="nav">
+        <ul class="desktop-navigation-list">
+          <li><a href="#furniture" class="nav-link">Наші меблі</a></li>
+          <li><a href="#about-us" class="nav-link">Про нас</a></li>
+          <li><a href="#faq-section" class="nav-link">Часті питання</a></li>
+          <li><a href="#feedback" class="nav-link">Відгуки</a></li>
+          <li><a href="#furniture" class="cta-button">До покупок</a></li>
+        </ul>
+      </nav>
+
+      <div class="menu-toggle-buttons">
+        <button class="burger" id="burger" aria-label="Open menu">
+          <svg class="burger-icon">
+            <use href="/js_118_katerynakld/img/svg/menu.svg"></use>
+          </svg>
+        </button>
+        <button class="close-menu" id="closeMenu">
+          <svg class="close-icon">
+            <use href="/js_118_katerynakld/img/svg/x.svg"></use>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+          <nav class="mobile-nav">
+            <ul class="mobile-navigation-list">
+              <li class="mobile-navigation-item">
+                <a href="#furniture" class="mobile-nav-link">Наші меблі</a>
+              </li>
+              <li class="mobile-navigation-item">
+                <a href="#about-us" class="mobile-nav-link">Про нас</a>
+              </li>
+              <li class="mobile-navigation-item">
+                <a href="#faq-section" class="mobile-nav-link">Часті питання</a>
+              </li>
+              <li class="mobile-navigation-item">
+                <a href="#feedback" class="mobile-nav-link">Відгуки</a>
+              </li>
+              <li class="mobile-navigation-item">
+                <a href="#furniture" class="mobile-cta-button">До покупок</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+    <main>
+      <section id="hero" class="hero">
+  <div class="container">
+    <div class="content">
+      <h1 class="hero__title">Створіть свій ідеальний дім</h1>
+      <p class="hero__subtitle">
+        Відкрийте для себе колекцію стильних та комфортних меблів, які
+        перетворять ваш простір. Наша продукція поєднує в собі елегантність та
+        функціональність.
+      </p>
+      <a class="hero__button" href="#feedback">Що про нас думають</a>
+    </div>
+  </div>
+</section>
+
+      <section class="furniture-list" id="furniture">
+  <div class="container">
+    <div id="floader" class="floader" aria-hidden="true"></div>
+    <h2 class="secondary-heading section-title">Наші меблі</h2>
+    <p class="body-text">Знайдіть ідеальні рішення для вашого інтерьеру</p>
+    <ul class="furniture-categories-list"></ul>
+    <ul class="furniture-gallery"></ul>
+    <div class="wrapper">
+      <button class="show-more-button visually-hidden" type="button">
+        Показати ще
+      </button>
+    </div>
+  </div>
+</section>
+
+      <section class="about-section" id="about-us">
+  <div class="container about-container">
+    <div class="about-text-wrapper">
+      <h2 class="secondary-heading about-title">Про Меблерію</h2>
+      <p class="body-text about-text">
+        У Меблерії ми прагнемо створювати затишок та функціональність у кожному
+        домі. Наша місія - пропонувати високоякісні меблі, що поєднують у собі
+        сучасний дизайн, довговічність та доступність. Ми віримо, що ідеальний
+        інтер'єр починається з правильних меблів.
+      </p>
+    </div>
+    <div class="about-img-wrapper">
+      <picture>
+        <source
+          media="(min-width: 1440px)"
+          srcset="/js_118_katerynakld/img/svg/about-us_img/about-us-desk.jpg 1x, /js_118_katerynakld/img/svg/about-us_img/about-us-desk@2x.jpg 2x"
+        />
+        <source
+          media="(min-width: 768px)"
+          srcset="/js_118_katerynakld/img/svg/about-us_img/about-us-tabl.jpg 1x, /js_118_katerynakld/img/svg/about-us_img/about-us-tabl@2x.jpg 2x"
+        />
+        <source
+          media="(max-width: 767px)"
+          srcset="/js_118_katerynakld/img/svg/about-us_img/about-us-mob.jpg 1x, /js_118_katerynakld/img/svg/about-us_img/about-us-mob@2x.jpg 2x"
+        />
+        <img
+          class="about-img"
+          src="/js_118_katerynakld/img/svg/about-us_img/about-us-tabl.jpg"
+          alt="image"
+          width="704"
+          height="436"
+        />
+      </picture>
+    </div>
+  </div>
+</section>
+
+      <section id="faq-section" class="faq-section">
+  <div class="container">
+    <h2 class="secondary-heading">Часті питання</h2>
+    <div class="accordion-container">
+      <div class="ac">
+        <p class="ac-header">
+          <button type="button" class="ac-trigger">
+            Як здійснюється доставка меблів?
+            <svg width="32" height="32" class="ac-trigger-icon">
+              <use href="/js_118_katerynakld/img/svg/icon.svg#chevron-down"></use>
+            </svg>
+          </button>
+        </p>
+        <div class="ac-panel">
+          <p class="ac-text">
+            Ми доставляємо замовлення по всій Україні через надійні служби.
+            Термін доставки зазвичай складає 3–7 днів залежно від регіону.
+          </p>
+        </div>
+      </div>
+      <div class="ac">
+        <p class="ac-header">
+          <button type="button" class="ac-trigger">
+            Чи є можливість вибрати колір або матеріал?
+            <svg width="32" height="32" class="ac-trigger-icon">
+              <use href="/js_118_katerynakld/img/svg/icon.svg#chevron-down"></use>
+            </svg>
+          </button>
+        </p>
+        <div class="ac-panel">
+          <p class="ac-text">
+            Так, у багатьох моделях доступні варіанти оббивки та кольорів. Усі
+            доступні опції вказані на сторінці товару.
+          </p>
+        </div>
+      </div>
+      <div class="ac">
+        <p class="ac-header">
+          <button type="button" class="ac-trigger">
+            Чи можна повернути товар, якщо він не підійшов?
+            <svg width="32" height="32" class="ac-trigger-icon">
+              <use href="/js_118_katerynakld/img/svg/icon.svg#chevron-down"></use>
+            </svg>
+          </button>
+        </p>
+        <div class="ac-panel">
+          <p class="ac-text">
+            Так, ви можете повернути товар протягом 14 днів, якщо він не був у
+            користуванні та збережений у первинному вигляді.
+          </p>
+        </div>
+      </div>
+      <div class="ac">
+        <p class="ac-header">
+          <button type="button" class="ac-trigger">
+            Чи надаєте ви послугу збирання меблів?
+            <svg width="32" height="32" class="ac-trigger-icon">
+              <use href="/js_118_katerynakld/img/svg/icon.svg#chevron-down"></use>
+            </svg>
+          </button>
+        </p>
+        <div class="ac-panel">
+          <p class="ac-text">
+            Так, під час оформлення замовлення можна обрати послугу збирання.
+            Наші майстри зберуть меблі у зручний для вас час.
+          </p>
+        </div>
+      </div>
+      <div class="ac">
+        <p class="ac-header">
+          <button type="button" class="ac-trigger">
+            Як здійснити оплату?
+            <svg width="32" height="32" class="ac-trigger-icon">
+              <use href="/js_118_katerynakld/img/svg/icon.svg#chevron-down"></use>
+            </svg>
+          </button>
+        </p>
+        <div class="ac-panel">
+          <p class="ac-text">
+            Ми приймаємо оплату карткою онлайн, банківським переказом або
+            післяплатою при отриманні.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section-feedback" id="feedback">
+  <div class="container">
+    <h2 class="secondary-heading">Відгуки клієнтів</h2>
+    <p class="feedback-p">
+      Дізнайтеся, що кажуть наші задоволені клієнти про наші меблі.
+    </p>
+    <div class="feedback-slider-wrapper">
+      <div class="feedback-swiper swiper">
+        <div class="swiper-wrapper"></div>
+      </div>
+      <div class="feedback-controls">
+        <div class="feedback-pagination swiper-pagination"></div>
+        <div class="feedback-nav-buttons">
+          <button id="prevBtn" class="nav-btn" aria-label="Попередній відгук">
+            <svg class="btn-left" width="25" height="25">
+              <use href="/js_118_katerynakld/assets/icon-BiusR6zz.svg#up-arrow-alt"></use>
+            </svg>
+          </button>
+          <button id="nextBtn" class="nav-btn" aria-label="Наступний відгук">
+            <svg class="btn-right" width="25" height="25">
+              <use href="/js_118_katerynakld/assets/icon-BiusR6zz.svg#up-arrow-alt"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <div class="gallery"></div>
+<div class="modal-overlay" data-modal>
+  <div class="modal-field">
+    <button class="modal-close-btn" type="button" data-modal-close>
+      <svg class="icon-close" width="32" height="32">
+        <use href="/js_118_katerynakld/assets/icon-BiusR6zz.svg#close"></use>
+      </svg>
+    </button>
+
+    <ul class="gallery-details"></ul>
+
+    <div class="content-wrapper">
+      <h2 class="details-title"></h2>
+      <p class="details-category"></p>
+      <p class="details-price">9 999 <span class="price-currency">грн</span></p>
+
+      <div id="rating">
+        <svg class="star" width="16" height="16">
+          <use href="/js_118_katerynakld/img/svg/star-empty.svg"></use>
+        </svg>
+      </div>
+
+      <p class="color-title">Колір</p>
+      <ul class="color-options"></ul>
+
+      <p class="details-description"></p>
+
+      <p class="details-size-text">
+        Розміри:<span class="details-size">280x180x85</span>
+      </p>
+
+      <button class="btn modal-order-btn" type="button">
+        Перейти до замовлення
+      </button>
+    </div>
+  </div>
+</div>
+
+      <div class="order-modal-overlay" data-modal>
+  <div class="order-modal">
+    <button class="modal-close" aria-label="Закрити">
+      <svg class="icon" width="32" height="32">
+        <use href="/js_118_katerynakld/img/svg/icon.svg#close"></use>
+      </svg>
+    </button>
+    <h2 class="secondary-heading">Замовити зворотний зв’язок</h2>
+    <form id="orderForm" class="order-form">
+      <div class="input-wrapper">
+        <label class="order-form-label">
+          Email*
+          <input
+            type="email"
+            name="email"
+            class="order-form-input form-control"
+            placeholder="your_email@gmail.com"
+            autocomplete="off"
+            required
+          />
+        </label>
+        <div class="invalid-feedback">
+          <p class="body-text">Будь ласка, введіть правильний email.</p>
+        </div>
+      </div>
+
+      <div class="input-wrapper">
+        <label class="order-form-label">
+          Телефон*
+          <input
+            type="text"
+            name="phone"
+            id="phone-input"
+            class="order-form-input form-control"
+            placeholder="+38 (099) 123 22 11"
+            required
+            pattern="^\+?[0-9\s\-\(\)]{7,}$"
+          />
+        </label>
+        <div class="invalid-feedback">
+          <p class="body-text">Будь ласка, введіть правильний телефон.</p>
+        </div>
+      </div>
+      <div class="input-wrapper">
+        <label class="order-form-label">
+          Коментар*
+          <textarea
+            name="comment"
+            class="order-form-input form-control"
+            placeholder="Type your message..."
+            minlength="5"
+            required
+            rows="4"
+          ></textarea>
+        </label>
+        <div class="invalid-feedback">
+          <p class="body-text">Коментар має містити не менше 5 символів.</p>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn" disabled>
+        Надіслати заявку
+      </button>
+    </form>
+    <div id="loader-modal" class="loader-modal visually-hidden"></div>
+  </div>
+</div>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer-wrapper">
+      <a
+        href="./index.html"
+        class="footer-logo"
+        aria-label="Comeback to Home page"
+      >
+        <img
+          class="footer-logo-icon"
+          src="/js_118_katerynakld/img/svg/footer-logo.svg"
+          alt="Company logo"
+        />
+      </a>
+      <div class="links-wrap">
+        <nav class="footer-nav">
+          <ul class="footer-nav-list">
+            <li><a href="#furniture" class="footer-nav-link">Наші меблі</a></li>
+            <li><a href="#about-us" class="footer-nav-link">Про нас</a></li>
+            <li>
+              <a href="#faq-section" class="footer-nav-link">Часті питання</a>
+            </li>
+            <li><a href="#feedback" class="footer-nav-link">Відгуки</a></li>
+          </ul>
+        </nav>
+        <ul class="footer-social-list">
+          <li>
+            <a
+              href="https://www.youtube.com/"
+              class="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Youtube"
+            >
+              <svg class="footer-social-icon" width="24" height="24">
+                <use href="/js_118_katerynakld/assets/social-icons-BdDdFJPd.svg#icon-youtube-logo"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              class="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Instagram"
+            >
+              <svg class="footer-social-icon" width="24" height="24">
+                <use href="/js_118_katerynakld/assets/social-icons-BdDdFJPd.svg#icon-instagram-logo"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              class="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Facebook"
+            >
+              <svg class="footer-social-icon" width="24" height="24">
+                <use href="/js_118_katerynakld/assets/social-icons-BdDdFJPd.svg#icon-facebook-logo"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <p class="footer-copyright">&copy; 2025 Relume. Всі права захищені.</p>
+    </div>
+  </div>
+</footer>
+
+
+  </body>
+</html>
